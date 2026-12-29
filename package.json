@@ -1,0 +1,24 @@
+{
+  "name": "my-first-repo",
+  "version": "1.0.0",
+  "description": "This repository contains my Introduction to Software Engineering and Computing lab exercises.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/adonialemayehu27-dev/AASTU-Software-Engineering-Lab.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/adonialemayehu27-dev/AASTU-Software-Engineering-Lab/issues"
+  },
+  "homepage": "https://github.com/adonialemayehu27-dev/AASTU-Software-Engineering-Lab#readme",
+  "devDependencies": {
+    "eslint": "^10.17.0"
+  }
+}
